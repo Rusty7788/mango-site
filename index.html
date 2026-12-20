@@ -8,8 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0e10);--soft:light-dark(#f5f5f7,#1a1a1d);--ink:light-dark(#111111,#f5f5f7);--mute:light-dark(#5f5f66,#a8a8b0);--line:light-dark(#e6e6ea,#2a2a2f);--or:#ff7a00;--or2:light-dark(#fff1e4,#2a1a0b);--orink:light-dark(#b34f00,#ffa24d)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:light-dark(#ffffff,#0e0e10);--soft:light-dark(#f5f5f7,#1a1a1d);--ink:light-dark(#111111,#f5f5f7);--mute:light-dark(#5f5f66,#a8a8b0);--line:light-dark(#e6e6ea,#2a2a2f);--or:#ff7a00;--or2:light-dark(#fff1e4,#2a1a0b);--orink:light-dark(#b34f00,#ffa24d)}
+
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Onest,system-ui,sans-serif;overflow-x:clip}
@@ -63,7 +63,7 @@ nav .btn{min-height:44px;padding:0 18px;font-size:15px}
 .p3{background:#e8302a;color:#fff;transform:rotate(2deg)}
 .p4{background:#16181d;color:#ffd7a8;transform:rotate(-2deg) translateY(18px)}
 .pst:hover{transform:rotate(0) scale(1.03)}
-@media(max-width:860px){.fan{max-width:520px;width:100%;margin:0 auto}}
+@media(max-width:860px){.hero{padding:40px 0 24px}.hero .w{grid-template-columns:1fr;gap:28px}.hero p{font-size:17px;margin:16px 0 24px}.fan{max-width:520px;width:100%;margin:0 auto}.acts .btn{flex:1 1 auto}}
 </style>
 <section class="hero"><div class="w">
 <div>
@@ -115,7 +115,7 @@ nav .btn{min-height:44px;padding:0 18px;font-size:15px}
 .n span{display:block;margin-top:10px;color:var(--mute);font-size:15px}
 .n.hl{background:var(--or);color:#1a0d00}.n.hl span{color:#3d2100}
 @media(max-width:1000px){.nums .w{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:640px){.nums .w{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.nums .w{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.n{padding:22px}.n.hl{grid-column:1/-1}}
 </style>
 <section class="nums" aria-label="Цифры"><div class="w">
 <div class="n hl"><b>1 млрд+</b><span>просмотров набрали сериалы и ролики, которые мы сделали в Mango Production: свои и для клиентов</span></div>
